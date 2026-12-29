@@ -29,15 +29,15 @@
           />
         </div>
         <div class="card-project__body">
-          <p class="card-project__status">
-            <i class="fas fa-circle" aria-hidden="true"></i>
-            <span data-i18n="status.done">Concluído</span>
+          <p class="card-project__brand">
+            <span class="card-project__logo" aria-hidden="true"></span>
+            <span class="card-project__brand-text" data-i18n="proj.badge"
+              >Um Projeto LZdev</span
+            >
           </p>
           <h3 class="card-project__name">Global Time</h3>
           <p class="card-project__desc" data-i18n="proj.time.desc">
-            Global-Time é uma aplicação web para consultar horários, utilizar
-            cronômetro e temporizador, com uma interface moderna, responsiva e
-            intuitiva.
+            Site de hora certa com cronômetro, temporizador, calendário e fusos horários.
           </p>
           <ul class="tag-list">
             <li class="tag">HTML</li>
@@ -69,81 +69,41 @@
         </div>
       </article>
 
-      <!-- SprintMax — sem página publicada: só o link do GitHub -->
+      <!-- LZdev — card em destaque (centro) -->
       <article
-        class="card-project spotlight reveal"
+        class="card-project card-project--featured card-project--link spotlight reveal"
         data-tilt
         data-tilt-max="5"
+        data-card-href="https://lzdev.com.br/"
       >
         <div class="card-project__thumb">
           <img
-            src="assets/images/projeto-loja.png"
-            alt="Captura de tela do projeto SprintMax"
-            width="640"
-            height="400"
-            loading="lazy"
-          />
-        </div>
-        <div class="card-project__body">
-          <p class="card-project__status">
-            <i class="fas fa-circle" aria-hidden="true"></i>
-            <span data-i18n="status.done">Concluído</span>
-          </p>
-          <h3 class="card-project__name">SprintMax</h3>
-          <p class="card-project__desc" data-i18n="proj.max.desc">
-            Sistema de vendas com CRUD completo: cadastro de produtos,
-            categorias e um painel administrativo em PHP e SQL.
-          </p>
-          <ul class="tag-list">
-            <li class="tag">PHP</li>
-            <li class="tag">SQL</li>
-            <li class="tag">CRUD</li>
-          </ul>
-          <div class="card-project__actions">
-            <a
-              href="https://github.com/destypc/Sprint-Max"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--ghost btn--sm"
-            >
-              <i class="fab fa-github" aria-hidden="true"></i> GitHub
-            </a>
-          </div>
-        </div>
-      </article>
-
-
-      <article
-        class="card-project card-project--link spotlight reveal"
-        data-tilt
-        data-tilt-max="5"
-        data-card-href="https://www.lzdev.com.br/"
-      >
-
-      <div class="card-project__thumb">
-          <img
             src="assets/images/projeto-lzdev.png"
-            alt="Captura de tela do projeto SprintMax"
+            alt="Captura de tela do projeto LZdev"
             width="640"
             height="400"
             loading="lazy"
           />
         </div>
         <div class="card-project__body">
-          <p class="card-project__status">
-            <i class="fas fa-circle" aria-hidden="true"></i>
-            <span data-i18n="status.done">Concluído</span>
+          <p class="card-project__brand">
+            <span class="card-project__logo" aria-hidden="true"></span>
+            <span class="card-project__brand-text" data-i18n="proj.badge"
+              >Um Projeto LZdev</span
+            >
           </p>
           <h3 class="card-project__name">LZdev</h3>
-          <p class="card-project__desc" data-i18n="proj.max.desc">
-            Website de divulgação da marca LzDev.
+          <p class="card-project__desc" data-i18n="proj.lzdev.desc">
+            Site oficial da LZdev, marca que cria sites e sistemas web sob medida.
           </p>
           <ul class="tag-list">
             <li class="tag">React</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">Tailwind CSS</li>
           </ul>
           <div class="card-project__actions">
             <a
-              href="https://lzdev.com.br"
+              href="https://lzdev.com.br/"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--primary btn--sm"
@@ -155,7 +115,64 @@
               <span data-i18n="btn.viewProject">Ver Projeto</span>
             </a>
             <a
-              href="https://www.lzdev.com.br/"
+              href="https://github.com/LZdevelopers/LZdev-Website"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost btn--sm"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fileosophy -->
+      <article
+        class="card-project spotlight reveal"
+        data-tilt
+        data-tilt-max="5"
+      >
+        <div class="card-project__thumb">
+          <img
+            src="assets/images/projeto-fileosophy.png"
+            alt="Captura de tela do projeto Fileosophy"
+            width="640"
+            height="400"
+            loading="lazy"
+          />
+        </div>
+        <div class="card-project__body">
+          <p class="card-project__brand">
+            <span class="card-project__logo" aria-hidden="true"></span>
+            <span class="card-project__brand-text" data-i18n="proj.badge"
+              >Um Projeto LZdev</span
+            >
+          </p>
+          <h3 class="card-project__name">Fileosophy</h3>
+          <p class="card-project__desc" data-i18n="proj.fileosophy.desc">
+            Mais de 70 ferramentas para converter, comprimir e editar arquivos direto no navegador.
+          </p>
+          <ul class="tag-list">
+            <li class="tag">React</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">Tailwind CSS</li>
+            <li class="tag">Node.js</li>
+          </ul>
+          <div class="card-project__actions">
+            <a
+              href="https://fileosophy.lzdev.com.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary btn--sm"
+            >
+              <i
+                class="fas fa-arrow-up-right-from-square"
+                aria-hidden="true"
+              ></i>
+              <span data-i18n="btn.viewProject">Ver Projeto</span>
+            </a>
+            <a
+              href="https://github.com/LZdevelopers/Fileosophy"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--ghost btn--sm"

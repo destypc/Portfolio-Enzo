@@ -111,12 +111,14 @@ export const translations = {
     "projects.title": "Meus <span>projetos</span>",
     "projects.subtitle":
       "Cada projeto abaixo me ensinou algo novo e me ajudou a evoluir um pouco mais como desenvolvedor.",
-    "status.done": "Concluído",
+    "proj.badge": "Um Projeto LZdev",
     "status.dev": "Em desenvolvimento",
     "proj.time.desc":
-      "Global-Time é uma aplicação web para consultar horários, utilizar cronômetro e temporizador, com uma interface moderna, responsiva e intuitiva.",
-    "proj.max.desc":
-      "Sistema de vendas com CRUD completo: cadastro de produtos, categorias e um painel administrativo em PHP e SQL.",
+      "Site de hora certa com cronômetro, temporizador, calendário e fusos horários.",
+    "proj.lzdev.desc":
+      "Site oficial da LZdev, marca que cria sites e sistemas web sob medida.",
+    "proj.fileosophy.desc":
+      "Mais de 70 ferramentas para converter, comprimir e editar arquivos direto no navegador.",
     "proj.soon.name": "Novo projeto chegando…",
     "proj.soon.desc":
       "Estou construindo algo novo agora mesmo. Em breve mais um projeto aparece por aqui — fica de olho! 🚀",
@@ -255,12 +257,14 @@ export const translations = {
     "projects.title": "My <span>projects</span>",
     "projects.subtitle":
       "Each project below taught me something new and helped me grow a little more as a developer.",
-    "status.done": "Completed",
+    "proj.badge": "An LZdev Project",
     "status.dev": "In development",
     "proj.time.desc":
-      "Global-Time is a web app to check the time and use a stopwatch and timer, with a modern, responsive and intuitive interface.",
-    "proj.max.desc":
-      "Sales system with a full CRUD: product and category management plus an admin dashboard in PHP and SQL.",
+      "Accurate time website with a stopwatch, timer, calendar and time zones.",
+    "proj.lzdev.desc":
+      "Official website of LZdev, a brand that builds custom websites and web systems.",
+    "proj.fileosophy.desc":
+      "Over 70 tools to convert, compress and edit files right in the browser.",
     "proj.soon.name": "New project coming soon…",
     "proj.soon.desc":
       "I'm building something new right now. Another project will show up here soon — stay tuned! 🚀",
@@ -399,12 +403,14 @@ export const translations = {
     "projects.title": "Mis <span>proyectos</span>",
     "projects.subtitle":
       "Cada proyecto de abajo me enseñó algo nuevo y me ayudó a crecer un poco más como desarrollador.",
-    "status.done": "Concluido",
+    "proj.badge": "Un Proyecto LZdev",
     "status.dev": "En desarrollo",
     "proj.time.desc":
-      "Global-Time es una aplicación web para consultar la hora y usar cronómetro y temporizador, con una interfaz moderna, responsiva e intuitiva.",
-    "proj.max.desc":
-      "Sistema de ventas con CRUD completo: registro de productos, categorías y un panel administrativo en PHP y SQL.",
+      "Sitio de hora exacta con cronómetro, temporizador, calendario y husos horarios.",
+    "proj.lzdev.desc":
+      "Sitio oficial de LZdev, marca que crea sitios y sistemas web a medida.",
+    "proj.fileosophy.desc":
+      "Más de 70 herramientas para convertir, comprimir y editar archivos directamente en el navegador.",
     "proj.soon.name": "Nuevo proyecto en camino…",
     "proj.soon.desc":
       "Estoy construyendo algo nuevo ahora mismo. Pronto aparecerá otro proyecto por aquí — ¡mantente atento! 🚀",

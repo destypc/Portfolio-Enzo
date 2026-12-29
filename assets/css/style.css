@@ -1693,10 +1693,15 @@ main,
 /* ─────────────────────────────────────────────────────
    10. PROJETOS
 ───────────────────────────────────────────────────── */
-/* Grade uniforme: todos os cards com a mesma largura, proporção e estrutura */
+/* Container mais largo que o padrão, para dar mais espaço aos cards */
+.projetos .container {
+  max-width: 1400px;
+}
+/* Três colunas com o card central (LZdev) em destaque: mais largo e mais
+   alto que os laterais, que ficam centralizados na vertical */
 .projetos__grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 1.5rem;
   align-items: stretch;
 }
@@ -1738,6 +1743,39 @@ main,
   padding: 1.4rem;
   flex: 1;
 }
+/* Selo LZdev: só o símbolo; o texto desliza ao passar o mouse no card */
+.card-project__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text);
+}
+/* Máscara: a logo acompanha a cor do texto nos temas claro e escuro */
+.card-project__logo {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  background: currentColor;
+  -webkit-mask: url("../images/lzdev-logo.png") center / contain no-repeat;
+  mask: url("../images/lzdev-logo.png") center / contain no-repeat;
+}
+.card-project__brand-text {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+/* Em telas de toque não há hover: o texto fica sempre visível */
+@media (hover: hover) {
+  .card-project__brand-text {
+    opacity: 0;
+    transform: translateX(-8px);
+    transition: opacity var(--t-base), transform var(--t-base);
+  }
+  .card-project:hover .card-project__brand-text,
+  .card-project:focus-within .card-project__brand-text {
+    opacity: 1;
+    transform: none;
+  }
+}
 .card-project__status {
   display: inline-flex;
   align-items: center;
@@ -1768,7 +1806,25 @@ main,
   padding-top: 0.4rem;
 }
 
-/* Card inteiro clicável (SprintMax) */
+/* Card em destaque: os laterais recuam em cima e embaixo */
+@media (min-width: 1025px) {
+  .projetos__grid .card-project:not(.card-project--featured) {
+    height: auto;
+    margin-block: 1.75rem;
+  }
+}
+.card-project--featured {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-lg);
+}
+.card-project--featured .card-project__name {
+  font-size: var(--fs-2xl);
+}
+.card-project--featured .card-project__desc {
+  font-size: var(--fs-base);
+}
+
+/* Card inteiro clicável (LZdev) */
 .card-project--link {
   cursor: pointer;
 }

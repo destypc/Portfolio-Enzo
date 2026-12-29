@@ -136,7 +136,8 @@ Depois acesse `http://localhost:5500`.
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [**Global Time**](https://global-time.lzdev.com.br/) | Aplicação web para consultar horários, utilizar cronômetro e temporizador, com interface moderna, responsiva e intuitiva | HTML · CSS · JavaScript |
-| [**SprintMax**](https://github.com/destypc/Sprint-Max) | Sistema de vendas com CRUD completo e painel administrativo | PHP · SQL |
+| [**LZdev**](https://lzdev.com.br/) | Website de divulgação da marca LZdev | React · JavaScript · Tailwind CSS |
+| [**Fileosophy**](https://fileosophy.lzdev.com.br/) | Projeto LZdev com mais de 70 ferramentas para converter, comprimir e editar arquivos direto no navegador | React · JavaScript · Tailwind CSS · Node.js |
 
 ---
 
